@@ -1,0 +1,54 @@
+.mc-composer--fullscreen {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  padding: 20px 18px var(--mc-safe-bottom);
+  background:
+    linear-gradient(180deg, rgba(244, 244, 245, 0.96), rgba(240, 240, 241, 0.98));
+}
+
+.mc-composer--fullscreen .mc-composer__surface {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100dvh - var(--mc-safe-bottom) - 20px);
+  border-radius: 28px;
+  box-shadow: none;
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.mc-composer--fullscreen .mc-attachments {
+  margin-bottom: 16px;
+}
+
+.mc-composer--fullscreen .mc-composer__editor-wrap {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100dvh - 220px - var(--mc-safe-bottom));
+}
+
+.mc-composer--fullscreen .mc-composer__editor {
+  flex: 1 1 auto;
+  max-height: none;
+  min-height: 100%;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  overflow-y: auto;
+}
+
+.mc-composer--fullscreen .mc-composer__row {
+  flex: 1 1 auto;
+  align-items: stretch;
+}
+
+.mc-composer--fullscreen .mc-composer__actions {
+  align-items: flex-end;
+}
+
+.mc-composer--fullscreen .mc-action--fullscreen {
+  background: rgba(15, 23, 42, 0.04);
+}
+
+body.mc-body-lock {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
