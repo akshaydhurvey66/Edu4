@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Reusable Mobile Composer</title>
+  <link rel="stylesheet" href="./css/composer.css">
+  <link rel="stylesheet" href="./css/attachments.css">
+  <link rel="stylesheet" href="./css/fullscreen.css">
+  <link rel="stylesheet" href="./css/animations.css">
+</head>
+<body>
+  <main class="demo-shell">
+    <section class="demo-phone">
+      <div class="demo-phone__content">
+        <div class="demo-ghost"></div>
+        <div class="demo-ghost demo-ghost--small"></div>
+      </div>
+      <div id="composer-mount"></div>
+    </section>
+
+    <section class="demo-notes" aria-live="polite">
+      <h1>Reusable Mobile Input Composer</h1>
+      <p>Framework-free, portable, mobile-first module.</p>
+      <pre id="publish-log">Waiting for publish callback...</pre>
+    </section>
+  </main>
+
+  <script defer src="./js/utils.js"></script>
+  <script defer src="./js/autosize.js"></script>
+  <script defer src="./js/attachments.js"></script>
+  <script defer src="./js/fullscreen.js"></script>
+  <script defer src="./js/publish.js"></script>
+  <script defer src="./js/composer.js"></script>
+  <script defer src="./js/demo.js"></script>
+</body>
+</html>
